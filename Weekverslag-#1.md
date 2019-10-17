@@ -52,5 +52,4 @@ SELECT * WHERE {
 * Het creëren van routes via de vue-router package (officiële complexere routing van vue). Ontdekken hoe dit werkt en hoe ik verschillende componenten op verschillende pagina's kan laten zien.
 * Het kiezen (en aanmaken) van fonts, een kleurpallet, een ruwe stylesheet. 
 * Het maken en bewaren van verschillende assets (svg's) die ik kan gaan gebruiken voor de esthetiek van de website.
-* 
 * Begin van de eerste echte pagina. Menubalk is nu af. 
