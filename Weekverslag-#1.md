@@ -32,6 +32,7 @@ Hoogstwaarschijnlijk ga ik alleen de fase rondom de dood uitwerken. Ik heb hier 
 
 ## Donderdag
 * SPARQL querry geschreven die relevant is voor mijn onderwerp:
+
 `PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
@@ -47,6 +48,7 @@ SELECT * WHERE {
          CONTAINS (?desc, "etc")
  )
 }`
+
 * Het creëren van routes via de vue-router package (officiële complexere routing van vue). Ontdekken hoe dit werkt en hoe ik verschillende componenten op verschillende pagina's kan laten zien.
 * Het kiezen (en aanmaken) van fonts, een kleurpallet, een ruwe stylesheet. 
 * Het maken en bewaren van verschillende assets (svg's) die ik kan gaan gebruiken voor de esthetiek van de website.
