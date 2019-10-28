@@ -53,3 +53,6 @@ SELECT * WHERE {
 * Het kiezen (en aanmaken) van fonts, een kleurpallet, een ruwe stylesheet. 
 * Het maken en bewaren van verschillende assets (svg's) die ik kan gaan gebruiken voor de esthetiek van de website.
 * Begin van de eerste echte pagina. Menubalk is nu af. 
+
+## Vrijdag
+Vandaag ben ik de hele dag bezig geweest met het inladen van data in een vue component. Ik heb hierbij het voorbeeld van Laurens gebruikt en deze omgeschreven zodat data wordt ingeladen. De data wordt nu vanuit de API ingeladen als JSON en ik kan nu alle properties ermee bereiken. Morgen ga ik deze verder stijlen.
