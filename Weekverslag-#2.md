@@ -7,7 +7,7 @@ Deze gastspreker vertelde over het belang van een goede basis leggen met Vanilla
 
 ## Dinsdag - 29 okt
 ### Vervolg DOM manipulatie
-Dinsdag ben ik weer doorgegaan met het aanpassen van de DOM binnen Vue. Ik heb voor ogen om te zorgen dat als je scrolt, het menu van kleur veranderd. Om vervolgens weer terug te veranderen als je naar boven scrolt. Na lang proberen is het mij gelukt om dit aan te passen door middel van een toegevoegde class die weer weg wordt gehaald wanneer je bovenaan de pagina bent. Ik heb dit uitgebreid uitgewerkt in [DOM manipulatie](#)
+Dinsdag ben ik weer doorgegaan met het aanpassen van de DOM binnen Vue. Ik heb voor ogen om te zorgen dat als je scrolt, het menu van kleur veranderd. Om vervolgens weer terug te veranderen als je naar boven scrolt. Na lang proberen is het mij gelukt om dit aan te passen door middel van een toegevoegde class die weer weg wordt gehaald wanneer je bovenaan de pagina bent. Ik heb dit uitgebreid uitgewerkt in [DOM manipulatie](https://github.com/Coenmathijssen/frontend-applications/wiki/DOM-manipulatie)
 
 ### Peer review
 De peer review kwam er aan en ik merkte dat ik nog geen readme had geschreven waarin het concept wordt uitgelegd, de SPARQL wordt beschreven, de installatie wordt uitgelegd, etc. Deze heb ik dinsdag zitten schrijven, om vervolgens te kunnen gebruiken in de peer review. Roy heeft dit vervolgens doorgelezen om feedback te geven. Hier kwamen een aantal nuttige dingen uit. Zoals de features die ik was vergeten of de query die ik niet goed heb uitgelegd. Deze ga ik aanpassen om vervolgens de issues te kunnen sluiten. 
@@ -17,7 +17,7 @@ Ook kwamen er twee sprekers van de Voorhoede vertellen over hun werk. Hierbij ma
 
 ## Woensdag - 30 okt
 ### Filteren en sorteren
-Vandaag ben ik de hele dag bezig geweest met het goed sorteren en filteren van de opgehaalde data. Hierbij was het mijn doel om de opgehaalde data met een filter aan te passen, om vervolgens live te laten veranderen op de website. Zodat er geen page refresh gedaan hoeft te worden en de data zo snel mogelijk wordt gefilterd. Daarnaast wou ik zorgen dat er alfabetisch gesorteerd kon worden. Dit is allemaal na een aantal pogingen gelukt. Een uitgebreide uitleg vind je hier: [Filteren en sorteren](#)
+Vandaag ben ik de hele dag bezig geweest met het goed sorteren en filteren van de opgehaalde data. Hierbij was het mijn doel om de opgehaalde data met een filter aan te passen, om vervolgens live te laten veranderen op de website. Zodat er geen page refresh gedaan hoeft te worden en de data zo snel mogelijk wordt gefilterd. Daarnaast wou ik zorgen dat er alfabetisch gesorteerd kon worden. Dit is allemaal na een aantal pogingen gelukt. Een uitgebreide uitleg vind je hier: [Filteren en sorteren](https://github.com/Coenmathijssen/frontend-applications/wiki/Filteren-en-sorteren)
 
 ### SPARQL query aangepast.
 Ik kwam erachter dat mijn query nog dubbele objecten ophaalde, namelijk in het Nederlands en in het Engels. Daarnaast kwam ik er ook achter dat de objecten nog niet allemaal uit Indonesië kwamen. Na een filter toe te hebben gevoegd op taal en de termmaster 'Indonesië' te hebben toegevoegd als vereiste, werkte dit wel.
@@ -26,10 +26,10 @@ Ik kwam erachter dat mijn query nog dubbele objecten ophaalde, namelijk in het N
 Donderdag was de dag waarbij ik alle losse eindjes aan elkaar moest knoppen. Zo heb ik de volgende dingen gedaan.
 
 ### Meer dingen modulair maken
-Ik kwam erachter dat er nog nauwelijks dingen waren binnen mijn app die echt modulair zijn. De dingen die ik had, gaven data niet dynamisch door. Ik kon dus niet een component in een ander component hebben en daar de data in een ander component van aanpassen. Deze zat tot nu nog _vast_ in het component. Dit heb ik uitgezocht en ben er nu achter hoe dat exact werkt. Voor een uitwerking van het technische aspect, zie [DOM manipulatie](#)
+Ik kwam erachter dat er nog nauwelijks dingen waren binnen mijn app die echt modulair zijn. De dingen die ik had, gaven data niet dynamisch door. Ik kon dus niet een component in een ander component hebben en daar de data in een ander component van aanpassen. Deze zat tot nu nog _vast_ in het component. Dit heb ik uitgezocht en ben er nu achter hoe dat exact werkt. Voor een uitwerking van het technische aspect, zie [DOM manipulatie](https://github.com/Coenmathijssen/frontend-applications/wiki/DOM-manipulatie)
 
 ### Sort reversen
-Sort kunnen reversen met een waarde die van true naar false veranderd. Dus ik wou fixen dat wanneer al is gesorteerd op alfabetisch, dat met nog een klik de functie zou veranderen naar filteren op omgekeerd alfabetisch. Daarnaast een class die toggled zodat ik de stijling kan veranderen voor de twee verschillende sorteer-functies. Voor een uitwerking van beide, zie [Filteren en sorteren](#) en [DOM manipulatie](#)
+Sort kunnen reversen met een waarde die van true naar false veranderd. Dus ik wou fixen dat wanneer al is gesorteerd op alfabetisch, dat met nog een klik de functie zou veranderen naar filteren op omgekeerd alfabetisch. Daarnaast een class die toggled zodat ik de stijling kan veranderen voor de twee verschillende sorteer-functies. Voor een uitwerking van beide, zie [Filteren en sorteren](https://github.com/Coenmathijssen/frontend-applications/wiki/Filteren-en-sorteren) en [DOM manipulatie](https://github.com/Coenmathijssen/frontend-applications/wiki/DOM-manipulatie)
 
 ### Wiki
 De wiki liep ook nog best wat achter. Deze heb ik dus bijgewerkt en ik heb alle technische dingen nog beter apart uitgelegd.
