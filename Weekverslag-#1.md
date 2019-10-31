@@ -1,9 +1,9 @@
 Week van 14 oktober 
 
-## Maandag 
+## Maandag - 14 okt
 De kickoff voor de tech track vond plaats in het Tropenmuseum in Amsterdam. Hier kregen wij van drie mensen een praatje over het vak, de case en wat we konden verwachten. Cindy Zalm en Peter Kraaijenveld zijn onze opdrachtgevers. Zij zijn werkzaam voor de 'stichting nationaal museum wereldculturen'. De opdracht werd door hun uitgelegd. Cindy zal de aankomende twee weken af en toe langskomen voor feedback en progressie omtrent de opdracht. Bij Peter kunnen we terecht voor vragen rondom de collectie en de tentoonstelling hiervan. Ivo Zandhuis is de expert rondom de database waar alle 500k objecten zijn opgeslagen. Hij gaf een introductie over de opzet van de database en de ondersteunende taal: SPARQL.
 
-## Dinsdag
+## Dinsdag - 15 okt
 Kennismaking gehad met de Tech Track. Rondleiding rond het Volkerenmuseum in Leiden. 
 ### Recap
 * Recap van blok TECH: npm, node, modules, server-side js & client-side js, etc. Ondanks dat ik dit vak heb gevolgd, heb ik mij de hele zomervakantie niet bezig gehouden met code. Deze recap was voor mij dus behoorlijk nuttig als start. 
@@ -22,7 +22,7 @@ Keuze gemaakt voor een framework. Uiteindelijk gekozen voor het Vue framework. I
 7. Makkelijk om modulaire code te schrijven.
 8. Open-source en onafhankelijk van een groot bedrijf.
 
-## Woensdag
+## Woensdag - 16 okt
 Bezig geweest met een concept bedenken. Ik heb een aantal concepten bedacht na het bekijken van de database:
 ![schetsen_Page_1](https://user-images.githubusercontent.com/43337909/67020097-f2a80300-f0fd-11e9-85d8-4b15223aaa74.jpg)
 
@@ -42,7 +42,7 @@ Het verder ontdekken van het vue framework: hoe zijn HTML, CSS en JS opgebouwd, 
 ### Presentatie Ivo en proberen eigen querries te schrijven.
 Ivo gaf aan het eind van de middag een presentatie over de opbouw van de database. Hij vertelde hoe termen kunnen afwijken en hoe daar een document voor is gemaakt om alle soortgelijke termen te vatten. Deze wordt gebruikt bij het opzoeken van data. Daarnaast is de database toegankelijk met SPARQL. Dit is een syntax waar de hele klas nog nooit heeft gewerkt. Gelukkig gaf Ivo een aantal live demo's en heeft hij een documentatie gemaakt voor de meest voorkomende querries. Je kan bijvoorbeeld op termen, categorieën, URI's, titels, landen en nog veel meer zoeken. Na de presentatie ben ik meteen bezig geweest om een paar willekeurige querries te schrijven, om te kijken of ik het een beetje snapte. Dit bleek nog wel ingewikkeld bij moeilijke zoekopdrachten. 
 
-## Donderdag
+## Donderdag - 17 okt
 ### SPARQL querry geschreven die relevant is voor mijn onderwerp
 Ik heb samen met Ivo gezeten zodat hij mij kon helpen met het zoeken naar een specifiek woord binnen bijvoorbeeld een titel of description. Categorieën rondom bijvoorbeeld de dood of geboorte zijn er namelijk niet. Na een aantal pogingen ben ik op de juiste querry gekomen. Deze is als volgt geschreven:
 
@@ -71,7 +71,7 @@ SELECT * WHERE {
 * Het maken en bewaren van verschillende assets (svg's) die ik kan gaan gebruiken voor de esthetiek van de website.
 * Begin van het eerste echte component. Ik ben bezig geweest met het maken van een menu en deze binnen een pagina te laden. Deze is net af.
 
-## Vrijdag
+## Vrijdag - 18 okt
 ### Data van de API inladen
 Vandaag ben ik de hele dag bezig geweest met het inladen van data in een vue component. Ik heb hierbij het voorbeeld van Laurens gebruikt en deze omgeschreven zodat data wordt ingeladen. Ik heb eerst geprobeerd de data überhaupt werkend in te laden met JSfiddle. Toen dat werkte, ben ik gaan proberen de om de data binnen vue in te laden en ook werkelijk op te slaan als variabele. Hiervoor heb ik een gedeelte van de code gebruikt van Laurens voorbeeld over data inladen in Vue. Deze heb ik bewerkt zodat het paste bij mijn project en benodigdheden. De data wordt nu ingeladen als JSON en ik kan er nu alle properties mee bereiken. De data wordt nu vanuit de API ingeladen als JSON en ik kan nu alle properties ermee bereiken. Morgen ga ik deze verder stijlen.
 
