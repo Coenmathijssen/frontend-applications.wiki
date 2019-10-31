@@ -28,6 +28,6 @@ vue: {
 ```
 
 Daarna moet je de style tag goed instellen om de juiste lang.
-```css 
+```html 
 <style lang="scss"> CSS content </style>
 ```
