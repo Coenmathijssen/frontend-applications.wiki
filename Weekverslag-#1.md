@@ -63,10 +63,10 @@ SELECT * WHERE {
 }`
 
 
-* Het creëren van routes via de vue-router package (officiële complexere routing van vue). Ontdekken hoe dit werkt en hoe ik verschillende componenten op verschillende pagina's kan laten zien. Bekijk de pagina over de [vue-router](#) om hier uitgebreider over te lezen.
+* Het creëren van routes via de vue-router package (officiële complexere routing van vue). Ontdekken hoe dit werkt en hoe ik verschillende componenten op verschillende pagina's kan laten zien. Bekijk de pagina over de [vue-router](https://github.com/Coenmathijssen/frontend-applications/wiki/vue-router) om hier uitgebreider over te lezen.
 
 ### Stijl, SCSS en begin component
-* Het opzetten van SCSS binnen VUE. Dit was nog wel een gedoetje. Ik moet node-sass en sass-loader als NPM packages installeren en een aantal configuraties doen. Ik heb beschreven hoe ik dit exact heb gedaan op [sass-loader config](#)
+* Het opzetten van SCSS binnen VUE. Dit was nog wel een gedoetje. Ik moet node-sass en sass-loader als NPM packages installeren en een aantal configuraties doen. Ik heb beschreven hoe ik dit exact heb gedaan op [sass-loader config](https://github.com/Coenmathijssen/frontend-applications/wiki/sass-loader-config)
 * Het kiezen (en aanmaken) van fonts, een kleurpallet, een ruwe stylesheet. 
 * Het maken en bewaren van verschillende assets (svg's) die ik kan gaan gebruiken voor de esthetiek van de website.
 * Begin van het eerste echte component. Ik ben bezig geweest met het maken van een menu en deze binnen een pagina te laden. Deze is net af.
