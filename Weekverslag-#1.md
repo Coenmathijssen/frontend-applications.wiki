@@ -1,18 +1,22 @@
 Week van 14 oktober 
 
+## Maandag 
+De kickoff voor de tech track vond plaats in het Tropenmuseum in Amsterdam. Hier kregen wij van drie mensen een praatje over het vak, de case en wat we konden verwachten. Cindy Zalm en Peter Kraaijenveld zijn onze opdrachtgevers. Zij zijn werkzaam voor de 'stichting nationaal museum wereldculturen'. De opdracht werd door hun uitgelegd. Cindy zal de aankomende twee weken af en toe langskomen voor feedback en progressie omtrent de opdracht. Bij Peter kunnen we terecht voor vragen rondom de collectie en de tentoonstelling hiervan. Ivo Zandhuis is de expert rondom de database waar alle 500k objecten zijn opgeslagen. Hij gaf een introductie over de opzet van de database en de ondersteunende taal: SPARQL.
+
 ## Dinsdag
 * Kennismaking gehad met de Tech Track. Rondleiding rond het Volkerenmuseum in Leiden. 
-* Recap van blok TECH: npm, node, modules, server-side js, etc.
+* Recap van blok TECH: npm, node, modules, server-side js & client-side js, etc. Ondanks dat ik dit vak heb gevolgd, heb ik mij de hele zomervakantie niet bezig gehouden met code. Deze recap was voor mij dus behoorlijk nuttig als start. 
 * Het opzetten van Node, NPM en de terminal
-* Keuze gemaakt voor een framework. Uiteindelijk gekozen voor het Vue framework. Ik heb hier al kort mee gewerkt tijdens mijn stage en was meteen enthousiast over hoe veelbelovend het kon zijn. Het is enorm light-weight en het nieuwste framework op de markt. Het maakt gebruik van object-oriented programming.
+* Keuze gemaakt voor een framework. Uiteindelijk gekozen voor het Vue framework. Ik heb hier al kort mee gewerkt tijdens mijn stage en was meteen enthousiast over hoe veelbelovend het kon zijn. Het is enorm light-weight en het nieuwste framework op de markt. Het maakt gebruik van object-oriented programming. De maker is een ex-Google medewerker en het framework is dus niet afhankelijk van een groot bedrijf. Het is open-source en heeft een aardige userbase die packages maken, vragen stellen en beantwoorden en tutorials geven. Ook de documentatie ziet er veelbelovend uit.
 * Onderzoek naar het framework
 1. Het framework maakt gebruik van object-oriented programming
 2. Kleine learning curve vergeleken met andere frameworks
 3. Enorm light-weight (niet groot)
-4. Je hebt een compiler nodig om het te gebruiken (zoals webpack)
-5. Vue.js heeft een eigen linter waarbij de app al kapot gaat als er een spatie teveel is.
+4. Je hebt een compiler nodig om het te gebruiken (zoals webpack). Althans: het moet omgeschreven worden naar reguliere HTML, CSS en JS bestanden om in de browser weergegeven te kunnen worden.
+5. Vue.js heeft een eigen linter waarbij de app al kapot gaat als er een spatie teveel is. Het is dus een behoorlijk strenge (maar dus ook goede) linter.
 6. Door Vue.js te gebruiken, kunnen we functies uitvoeren en nieuwe data ophalen, zonder de betreffende pagina te hoeven herladen.
-7. Makkelijk om modulaire code te schrijven
+7. Makkelijk om modulaire code te schrijven.
+8. Open-source en onafhankelijk van een groot bedrijf.
 
 ## Woensdag
 * Bezig geweest met een concept bedenken. Ik heb een aantal concepten bedacht na het bekijken van de database:
