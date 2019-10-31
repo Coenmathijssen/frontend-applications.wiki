@@ -22,17 +22,17 @@ Bij sorteren heb ik een knop die een sorteerfunctie uitvoert. Belangrijk is dat 
 Vervolgens heb ik de functie alfabeticalSort geschreven. Als de data van **whichSort** false is, dan wordt er gesorteerd op alfabetisch. Is de waarde true, dan wordt er reversed alfabetisch gesorteerd.
 ```javascript
 alfabeticalSort() {
-      this.whichSort = !this.whichSort
-      let filteredData = this.filteredData
-      if(this.whichSort === true) {
-        filteredData.sort((a, b) => (a.placeName.value > b.placeName.value) ? 1 : -1)
-        // https://stackoverflow.com/questions/37465289/how-to-set-timeout-in-a-vuejs-method/37465651
-        // The textContent will be changed to the corresponding data. Here a timer is applied so the button can first grow larger before adding more text.
-        setTimeout(function() {
-        this.$refs.button.textContent = this.alfabeticalReversed
-      }.bind(this), 500)
-      // whichSort boolean will be switched when the function runs. If it's true, the array of filteredData will be sorted alfabetically, if it's false it will be sorted reversed alfabetically.
-      } else {
+  this.whichSort = !this.whichSort
+  let filteredData = this.filteredData
+  if(this.whichSort === true) {
+    filteredData.sort((a, b) => (a.placeName.value > b.placeName.value) ? 1 : -1)
+    // https://stackoverflow.com/questions/37465289/how-to-set-timeout-in-a-vuejs-method/37465651
+    // The textContent will be changed to the corresponding data. Here a timer is applied so the button can first grow larger before adding more text.
+    setTimeout(function() {
+      this.$refs.button.textContent = this.alfabeticalReversed
+    }.bind(this), 500)
+    // whichSort boolean will be switched when the function runs. If it's true, the array of filteredData will be sorted alfabetically, if it's false it will be sorted reversed alfabetically.
+    } else {
         this.$refs.button.textContent = this.alfabetical
         console.log(this.alfabetical)
         filteredData.sort((a, b) => (a.placeName.value < b.placeName.value) ? 1 : -1)
