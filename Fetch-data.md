@@ -1,0 +1,1 @@
+Voor de data fetch heb ik gebruik gemaakt van de voorbeeldcode van Laurens. Hij had een stukje geschreven in Vue om data op te halen. Deze heb ik in JSfiddle gegooid en aangepast zodat deze zou werken met mijn query. Toen dit werkte, ben ik overgegaan naar het uitbreiden van de code zodat de fetch ook binnen vue past. 
